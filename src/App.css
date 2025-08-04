@@ -1,0 +1,230 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* Estilos personalizados para o Guia Comercial Digital */
+
+/* Animações suaves */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Classes utilitárias */
+.animate-fade-in-up {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.animate-pulse-slow {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Gradientes personalizados */
+.bg-portal-gradient {
+  background: linear-gradient(135deg, #21366B 0%, #1a2a56 50%, #21366B 100%);
+}
+
+.bg-portal-gradient-light {
+  background: linear-gradient(135deg, rgba(33, 54, 107, 0.05) 0%, rgba(26, 42, 86, 0.1) 50%, rgba(33, 54, 107, 0.05) 100%);
+}
+
+/* Efeitos de hover melhorados */
+.hover-lift {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.hover-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+/* Scrollbar personalizada */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #21366B;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #1a2a56;
+}
+
+/* Melhorias para cards */
+.card-hover {
+  transition: all 0.3s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px -5px rgba(33, 54, 107, 0.1), 0 4px 6px -2px rgba(33, 54, 107, 0.05);
+}
+
+/* Efeitos de texto */
+.text-gradient {
+  background: linear-gradient(135deg, #21366B 0%, #1a2a56 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Loading spinner personalizado */
+.spinner-portal {
+  border: 3px solid #f3f4f6;
+  border-top: 3px solid #21366B;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Melhorias para inputs */
+.input-portal {
+  transition: all 0.3s ease;
+}
+
+.input-portal:focus {
+  border-color: #21366B;
+  box-shadow: 0 0 0 3px rgba(33, 54, 107, 0.1);
+}
+
+/* Efeitos de backdrop */
+.backdrop-blur-portal {
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+/* Melhorias para botões */
+.btn-portal {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn-portal:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 20px -5px rgba(33, 54, 107, 0.3);
+}
+
+/* Responsividade melhorada */
+@media (max-width: 768px) {
+  .mobile-optimized {
+    padding: 1rem;
+  }
+  
+  .mobile-text {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+  }
+}
+
+/* Melhorias para acessibilidade */
+.focus-visible-portal:focus-visible {
+  outline: 2px solid #21366B;
+  outline-offset: 2px;
+}
+
+/* Efeitos de transição suaves */
+.transition-portal {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Melhorias para imagens */
+.img-portal {
+  transition: transform 0.3s ease;
+}
+
+.img-portal:hover {
+  transform: scale(1.05);
+}
+
+/* Efeitos de sombra personalizados */
+.shadow-portal {
+  box-shadow: 0 4px 6px -1px rgba(33, 54, 107, 0.1), 0 2px 4px -1px rgba(33, 54, 107, 0.06);
+}
+
+.shadow-portal-lg {
+  box-shadow: 0 10px 15px -3px rgba(33, 54, 107, 0.1), 0 4px 6px -2px rgba(33, 54, 107, 0.05);
+}
+
+/* Estilos para header mobile */
+@media (max-width: 768px) {
+  .mobile-menu-link:hover {
+    background-color: rgba(255,255,255,0.1) !important;
+
+  }
+}
